@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Node / Obsidian plugin build
+node_modules/
+plugin/obsidian-scratch-cleanup/main.js
+plugin/obsidian-scratch-cleanup/*.js.map
+
+# Built binaries
+*.app/
+wrapper/build/
