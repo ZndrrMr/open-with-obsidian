@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-scratch-cleanup",
+  "name": "Open With Obsidian — Scratch Cleanup",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Cleans up per-file symlinks created by OpenWithObsidian.app when their tab is closed.",
+  "author": "open-with-obsidian",
+  "isDesktopOnly": true
+}
