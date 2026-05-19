@@ -66,6 +66,8 @@ Expected:
 - Obsidian launches (or focuses) and shows the file in a new window backed by a hidden `ScratchVault`.
 - After you close that tab, the per-file symlink and sidecar in the scratch vault are removed automatically.
 
+> **If the first attempt errors with "Unable to find a vault for the URL"** — Obsidian was already running when the wrapper added `ScratchVault` to its registry, and Obsidian caches the registered-vault list in memory at startup. Cmd-Q to fully quit Obsidian and try again. After that one-time restart, the vault is permanently registered and every subsequent open works without a restart.
+
 ### 4a. First-run plugin trust (one time only)
 
 The cleanup plugin is sideloaded into the scratch vault — it is **not** distributed through the Obsidian Community Plugins store. The first time `ScratchVault` opens, Obsidian will show a "**Trust author and enable plugins**" dialog because the vault contains a community plugin it hasn't seen before. Click through it:
