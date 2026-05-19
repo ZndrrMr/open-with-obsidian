@@ -66,6 +66,18 @@ Expected:
 - Obsidian launches (or focuses) and shows the file in a new window backed by a hidden `ScratchVault`.
 - After you close that tab, the per-file symlink and sidecar in the scratch vault are removed automatically.
 
+### 4a. First-run plugin trust (one time only)
+
+The cleanup plugin is sideloaded into the scratch vault — it is **not** distributed through the Obsidian Community Plugins store. The first time `ScratchVault` opens, Obsidian will show a "**Trust author and enable plugins**" dialog because the vault contains a community plugin it hasn't seen before. Click through it:
+
+1. Settings (cog icon) → **Community plugins**.
+2. If you see a "Turn on community plugins" / "Trust author and enable" prompt, accept it.
+3. Confirm `Open With Obsidian — Scratch Cleanup` is listed under **Installed plugins** and toggled **on**.
+
+This is a one-time security gate that Obsidian enforces for any community plugin not installed through its marketplace. After you accept it once, the plugin auto-loads on every future scratch-vault open.
+
+If the plugin doesn't appear cleaning up symlinks after you close a tab, check this first — it almost certainly means the trust dialog wasn't accepted yet.
+
 ## How it decides what to do
 
 When you open a markdown file via the wrapper:

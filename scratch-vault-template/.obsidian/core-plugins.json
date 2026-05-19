@@ -1,0 +1,12 @@
+{
+  "file-explorer": true,
+  "global-search": true,
+  "switcher": true,
+  "command-palette": true,
+  "page-preview": true,
+  "outline": true,
+  "word-count": true,
+  "editor-status": true,
+  "canvas": true,
+  "file-recovery": true
+}

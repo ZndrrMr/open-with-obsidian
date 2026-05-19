@@ -46,6 +46,8 @@ What's done, what's left for you, and what was verified along the way.
 3. **Smoke test** by double-clicking a `.md` file anywhere outside a vault.
    Expected: Obsidian opens in a new window with that file. Close the tab → the scratch-vault entry is removed automatically.
 
+4. **One-time plugin trust dialog.** The cleanup plugin is sideloaded into the scratch vault (not from the Community Plugins store), so the first time `ScratchVault` opens, Obsidian will show a "Trust author and enable plugins" dialog. Accept it. See [`docs/SETUP.md`](SETUP.md) §4a.
+
 Detailed steps and troubleshooting in [`docs/SETUP.md`](SETUP.md).
 
 ## What I couldn't verify
