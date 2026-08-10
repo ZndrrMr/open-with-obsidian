@@ -1,7 +1,5 @@
 # open-with-obsidian Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
-
 **Goal:** Ship a macOS Swift wrapper `.app` + Obsidian plugin pair so that double-clicking any `.md` / `.markdown` / `.txt` / `.canvas` file in Finder opens it in Obsidian — even when the file isn't part of any vault — without cluttering the user's vault list.
 
 **Architecture:** Wrapper `.app` is registered as the file handler. It reads `obsidian.json` to decide whether the file lives in an existing vault. If yes, fires `obsidian://open?vault=...`. If no, symlinks the file into a hidden `ScratchVault` under a hash subfolder, writes a sidecar mapping, and fires the URL. A companion Obsidian plugin installed only in `ScratchVault` listens for tab close and removes the symlink + sidecar, with startup reconciliation for orphans.
@@ -15,10 +13,9 @@
 ```
 open-with-obsidian/
 ├── docs/
-│   ├── superpowers/
-│   │   ├── specs/2026-05-18-open-with-obsidian-design.md   # done
-│   │   └── plans/2026-05-18-open-with-obsidian.md          # this file
-│   └── SETUP.md                                            # user-facing setup
+│   ├── plans/2026-05-18-open-with-obsidian.md               # this file
+│   ├── specs/2026-05-18-open-with-obsidian-design.md        # done
+│   └── SETUP.md                                             # user-facing setup
 ├── plugin/
 │   └── obsidian-scratch-cleanup/
 │       ├── manifest.json
