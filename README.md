@@ -18,9 +18,8 @@ Two components:
 .
 ├── docs/
 │   ├── SETUP.md                                                # user-facing setup
-│   └── superpowers/
-│       ├── specs/2026-05-18-open-with-obsidian-design.md       # design doc
-│       └── plans/2026-05-18-open-with-obsidian.md              # implementation plan
+│   ├── plans/2026-05-18-open-with-obsidian.md                   # implementation plan
+│   └── specs/2026-05-18-open-with-obsidian-design.md            # design doc
 ├── plugin/obsidian-scratch-cleanup/                            # TypeScript Obsidian plugin
 │   ├── src/                                                    # main, sidecar, cleanup, reconcile, settings, pathHash
 │   └── tests/                                                  # 26 jest tests
@@ -49,5 +48,5 @@ Together: 46 tests across the two components.
 
 ## Design + plan
 
-- [`docs/superpowers/specs/2026-05-18-open-with-obsidian-design.md`](docs/superpowers/specs/2026-05-18-open-with-obsidian-design.md)
-- [`docs/superpowers/plans/2026-05-18-open-with-obsidian.md`](docs/superpowers/plans/2026-05-18-open-with-obsidian.md)
+- [`docs/specs/2026-05-18-open-with-obsidian-design.md`](docs/specs/2026-05-18-open-with-obsidian-design.md)
+- [`docs/plans/2026-05-18-open-with-obsidian.md`](docs/plans/2026-05-18-open-with-obsidian.md)
